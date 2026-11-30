@@ -4,10 +4,6 @@ Welcome to my resume repository!
 
 I am an Information Science and Engineering student interested in software development, programming, and emerging technologies.
 
-Resume
-
-[📄 View My Resume](./Parvati%20Hiremath%20Resume.pdf)
-
 Technical Skills
 - Java
 - Python
