@@ -6,7 +6,7 @@ I am an Information Science and Engineering student interested in software devel
 
 Resume
 
-📄 [View My Resume](Parvati_Hiremath_Resume.pdf)
+[📄 View My Resume](./Parvati_Hiremath_Resume.pdf)
 
 Technical Skills
 - Java
