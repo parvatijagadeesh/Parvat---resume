@@ -14,6 +14,7 @@ Technical Skills
 Parvati Hiremath – Portfolio
 
 🌐 **Explore My Portfolio:** https://parvatijagadeesh.github.io/Parvati-resume/
+
 Connect With Me
 - [GitHub](https://github.com/parvatijagadeesh)
 - [LinkedIn](https://linkedin.com/in/parvati-hiremath17)
