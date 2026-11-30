@@ -1,6 +1,6 @@
 Parvati Hiremath
 
-Welcome to my resume repository!
+Welcome to my resume and portfolio repository!
 
 I am an Information Science and Engineering student interested in software development, programming, and emerging technologies.
 
